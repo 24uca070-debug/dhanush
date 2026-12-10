@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Monish's personal portfolio — BCA student and aspiring IT professional.">
+  <title>Monish | BCA Student & Aspiring Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header: navigation links use data-scroll-link for smooth scrolling -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Go to top">Monish<span>.</span></a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Project Ideas</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <!-- Theme toggle state is stored in localStorage by script.js -->
+      <button class="theme-toggle icon-button" type="button" aria-label="Switch to light theme" title="Change theme">
+        <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.2A8.5 8.5 0 0 1 9.8 3a8.5 8.5 0 1 0 11.2 11.2Z"/></svg>
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / About intro -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Open to internship & entry-level opportunities</p>
+          <h1 id="hero-title">Hi, I'm <span>Monish</span></h1>
+          <p class="hero-role">BCA Student <span aria-hidden="true">•</span> Aspiring IT Professional</p>
+          <p class="hero-text">I enjoy learning how the web works and building a strong foundation in Python and front-end development.</p>
+          <div class="hero-actions">
+            <a class="button primary-button" href="#projects">Explore My Ideas</a>
+            <a class="button secondary-button" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Profile summary">
+          <div class="profile-orbit">
+            <div class="profile-avatar" aria-label="Monish profile initials">M</div>
+          </div>
+          <p class="profile-name">Monish</p>
+          <p class="profile-location">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            Attur, Salem
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About section: update this objective as your experience grows -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Get to know me</p>
+          <h2 id="about-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-card">
+            <h3>Career Objective</h3>
+            <p>Motivated BCA student seeking an entry-level opportunity or internship in the IT industry to apply foundational knowledge of HTML, CSS, and Python, and eager to strengthen technical skills, gain practical experience, and contribute to team goals through creativity, adaptability, and continuous learning.</p>
+          </article>
+
+          <article class="card education-card">
+            <h3>Education</h3>
+            <div class="education-item">
+              <div class="education-icon" aria-hidden="true">🎓</div>
+              <div>
+                <h4>Bachelor of Computer Applications (BCA)</h4>
+                <p>Muthayammal College of Arts and Science (Autonomous)</p>
+                <p class="education-meta">Expected Graduation: 2027</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills: tabs show a short learning/practice detail for each skill -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">What I'm learning</p>
+          <h2 id="skills-title">Technical Skills</h2>
+        </div>
+
+        <div class="skill-panel card">
+          <div class="skill-tabs" role="tablist" aria-label="Technical skills">
+            <button class="skill-tab active" type="button" role="tab" aria-selected="true" data-skill="python">Python</button>
+            <button class="skill-tab" type="button" role="tab" aria-selected="false" data-skill="html">HTML</button>
+            <button class="skill-tab" type="button" role="tab" aria-selected="false" data-skill="css">CSS</button>
+          </div>
+          <div class="skill-detail" id="skill-detail" role="tabpanel" aria-live="polite">
+            <div class="skill-mark python-mark">Py</div>
+            <div>
+              <h3>Python</h3>
+              <p>Practicing core concepts, problem-solving, data handling, and building console-based applications.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project ideas: clearly presented as proposed ideas, not completed work -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Future exploration</p>
+          <h2 id="projects-title">Proposed Project Ideas &amp; Areas of Interest</h2>
+          <p>Concept ideas I am interested in developing while learning and strengthening my skills.</p>
+        </div>
+
+        <div class="project-filters" aria-label="Filter project ideas">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="web">Web &amp; Full-Stack</button>
+          <button class="filter-button" type="button" data-filter="ai">AI &amp; Data</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="card project-card" data-category="web">
+            <div class="project-number">01</div>
+            <div class="project-category">Web &amp; Full-Stack</div>
+            <h3>E-commerce Website</h3>
+            <p>A proposed online shopping experience with product browsing, cart management, and a payment workflow.</p>
+            <button class="text-button view-details" type="button" data-project="ecommerce">View Concept Details <span>→</span></button>
+          </article>
+
+          <article class="card project-card" data-category="web">
+            <div class="project-number">02</div>
+            <div class="project-category">Web &amp; Full-Stack</div>
+            <h3>College Event or Attendance Portal</h3>
+            <p>A proposed portal for event registration or attendance with separate access for students and administrators.</p>
+            <button class="text-button view-details" type="button" data-project="portal">View Concept Details <span>→</span></button>
+          </article>
+
+          <article class="card project-card" data-category="web">
+            <div class="project-number">03</div>
+            <div class="project-category">Web &amp; Full-Stack</div>
+            <h3>Personal Finance Tracker</h3>
+            <p>A proposed dashboard for recording income and expenses, with visual summaries and spending charts.</p>
+            <button class="text-button view-details" type="button" data-project="finance">View Concept Details <span>→</span></button>
+          </article>
+
+          <article class="card project-card" data-category="ai">
+            <div class="project-number">04</div>
+            <div class="project-category">AI &amp; Data</div>
+            <h3>Resume Skill-Matching Tool</h3>
+            <p>A proposed tool that compares a resume with job requirements and highlights matching or missing skills.</p>
+            <button class="text-button view-details" type="button" data-project="resume">View Concept Details <span>→</span></button>
+          </article>
+
+          <article class="card project-card" data-category="ai">
+            <div class="project-number">05</div>
+            <div class="project-category">AI &amp; Data</div>
+            <h3>Student-Support Chatbot</h3>
+            <p>A proposed chatbot using an API to answer common student questions and assist with campus information.</p>
+            <button class="text-button view-details" type="button" data-project="chatbot">View Concept Details <span>→</span></button>
+          </article>
+
+          <article class="card project-card" data-category="ai">
+            <div class="project-number">06</div>
+            <div class="project-category">AI &amp; Data</div>
+            <h3>Sentiment or Spam Classifier</h3>
+            <p>A proposed classification application with a simple web interface for analyzing text or messages.</p>
+            <button class="text-button view-details" type="button" data-project="classifier">View Concept Details <span>→</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact: copy controls and mail form are handled by script.js -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Let's connect</p>
+          <h2 id="contact-title">Contact Me</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <article class="card contact-card">
+              <div class="contact-icon" aria-hidden="true">✉</div>
+              <div>
+                <h3>Email</h3>
+                <p>monishmurugesan67@gmail.com</p>
+                <button class="copy-button" type="button" data-copy="monishmurugesan67@gmail.com" data-label="Copy email">Copy email</button>
+              </div>
+            </article>
+
+            <article class="card contact-card">
+              <div class="contact-icon" aria-hidden="true">☎</div>
+              <div>
+                <h3>Phone</h3>
+                <p>8438157220</p>
+                <button class="copy-button" type="button" data-copy="8438157220" data-label="Copy phone">Copy phone</button>
+              </div>
+            </article>
+
+            <a class="button primary-button mail-button" href="mailto:monishmurugesan67@gmail.com">Send me an email</a>
+          </div>
+
+          <form class="card contact-form" id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name">
+              <small class="field-error" aria-live="polite"></small>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+              <small class="field-error" aria-live="polite"></small>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message"></textarea>
+              <small class="field-error" aria-live="polite"></small>
+            </div>
+            <button class="button primary-button" type="submit">Send Message</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal for project concept details; populated by script.js -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content card" role="document">
+      <button class="modal-close icon-button" type="button" aria-label="Close project details" data-close-modal>×</button>
+      <p class="project-category" id="modal-category"></p>
+      <h2 id="modal-title"></h2>
+      <div class="modal-section">
+        <h3>Overview</h3>
+        <p id="modal-overview"></p>
+      </div>
+      <div class="modal-section">
+        <h3>Planned Tech Stack</h3>
+        <div class="tag-list" id="modal-stack"></div>
+      </div>
+      <div class="modal-section">
+        <h3>Key Features</h3>
+        <ul id="modal-features"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to top appears after the visitor scrolls down -->
+  <button class="back-to-top icon-button" type="button" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+  </button>
+
+  <!-- Toast used for copy confirmations and form feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Monish. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
